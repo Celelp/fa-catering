@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://celelp.github.io/fa-catering/sitemap.xml
+Sitemap: https://fasabores.netlify.app/sitemap.xml
