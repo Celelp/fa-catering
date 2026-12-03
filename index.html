@@ -8,340 +8,37 @@
 <meta name="theme-color" content="#1F1A17">
 <link rel="canonical" href="https://fa-catering.pages.dev/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FoodEstablishment","name":"FA · Sabores que reúnen momentos","alternateName":"Agustín Arias, catering para eventos","description":"Catering para eventos en Salta: perniles, arrollado, copetín (empanadas, chips de pollo, pizzetas, sándwiches de miga, minipanchos, salchichas envueltas), panes brioche y cheesecakes. Pedidos por WhatsApp.","url":"https://fa-catering.pages.dev/","image":"https://fa-catering.pages.dev/img/og.jpg","logo":"https://fa-catering.pages.dev/img/logo-sello.png","telephone":"+54 9 387 579-2424","servesCuisine":"Argentina","areaServed":{"@type":"City","name":"Salta"},"address":{"@type":"PostalAddress","addressLocality":"Salta","addressRegion":"Salta","addressCountry":"AR"},"founder":{"@type":"Person","name":"Agustín Arias","jobTitle":"Profesional Gastronómico"}}
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"FA · Sabores que reúnen momentos","alternateName":"Agustín Arias, catering para eventos","description":"Catering para eventos en Salta: perniles, arrollado, copetín (empanadas, chips de pollo, pizzetas, sándwiches de miga, minipanchos, salchichas envueltas), panes brioche y cheesecakes. Pedidos por WhatsApp.","url":"https://fa-catering.pages.dev/","image":"https://fa-catering.pages.dev/assets/img/marca/compartir-redes.jpg","logo":"https://fa-catering.pages.dev/assets/img/marca/logo-sello.png","telephone":"+54 9 387 579-2424","servesCuisine":"Argentina","areaServed":{"@type":"City","name":"Salta"},"address":{"@type":"PostalAddress","addressLocality":"Salta","addressRegion":"Salta","addressCountry":"AR"},"founder":{"@type":"Person","name":"Agustín Arias","jobTitle":"Profesional Gastronómico"}}
 </script>
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="assets/iconos/favicon.png">
+<link rel="apple-touch-icon" href="assets/iconos/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
 <meta property="og:title" content="FA · Sabores que reúnen momentos">
 <meta property="og:description" content="Catering para eventos en Salta. Perniles, copetín y cheesecakes. Pedidos por WhatsApp.">
-<meta property="og:image" content="https://fa-catering.pages.dev/img/og.jpg">
+<meta property="og:image" content="https://fa-catering.pages.dev/assets/img/marca/compartir-redes.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700&family=Mr+Dafoe&display=swap">
-<style>
-[hidden]{display:none!important}
-body{margin:0}
-/* Layout: todo en el registro de la portada. Bandas de carbón que alternan dos tonos, dorado del logo como acento,
-   la boca del horno como marco recurrente y filetes dorados con rombo (como los del logo) entre secciones. */
-:root{
-  --carbon:#1F1A17; --carbon-0:#171310; --carbon-2:#2A231F; --carbon-3:#3A302A;
-  --crema:#F5EDE0; --crema-2:#EBDFCC; --arena:#DCC3A1;
-  --dorado:#C9A24A; --dorado-claro:#E2C47E; --dorado-osc:#8E6F2B;
-  --adobe:#B4583B; --adobe-osc:#8F3F27; --cardon:#66704F;
-  --tinta:#2B211C; --tinta-suave:#5E4E43; --en-oscuro:#EFE5D6; --en-oscuro-suave:#BFB1A0;
-  --display:"Alegreya", Georgia, "Times New Roman", serif;
-  --texto:"Alegreya Sans", "Segoe UI", system-ui, sans-serif;
-  --firma:"Mr Dafoe", "Brush Script MT", cursive;
-  --radio:14px;
-  color-scheme:dark;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--carbon);color:var(--en-oscuro);font-family:var(--texto);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--carbon)}
-img{display:block;max-width:100%}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--dorado-claro);outline-offset:3px;border-radius:6px}
-h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
-p{margin:0}
-.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.eyebrow{font-family:var(--texto);font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
-
-/* texturas */
-.fogon{background:var(--carbon);color:var(--en-oscuro);position:relative;isolation:isolate}
-.fogon::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9 0 0 0 0 .75 0 0 0 0 .5 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
-
-/* filete dorado entre secciones, como los del logo */
-.filete{height:1px;background:linear-gradient(90deg,transparent,rgba(201,162,74,.6) 30%,rgba(201,162,74,.6) 70%,transparent);position:relative;z-index:2}
-.filete::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--dorado);box-shadow:0 0 0 5px var(--carbon)}
-.fogon.alt{background:var(--carbon-0)}
-.titulo{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:800;letter-spacing:-.01em;margin-top:12px}
-.titulo em{font-style:italic;font-weight:500;color:var(--dorado-claro)}
-
-/* cabecera */
-.cab{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(31,26,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,74,.25)}
-.cab .wrap{display:flex;align-items:center;gap:20px;padding-block:10px}
-.marca{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
-.marca img{width:46px;height:46px}
-.marca span{font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.1;color:var(--en-oscuro)}
-.marca small{display:block;font-family:var(--texto);font-weight:500;font-size:.75rem;color:var(--dorado-claro);letter-spacing:.06em}
-.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
-.nav a{text-decoration:none;font-weight:500;font-size:.95rem;padding:8px 10px;border-radius:8px;color:var(--en-oscuro-suave)}
-.nav a:hover{color:var(--dorado-claro);background:rgba(201,162,74,.08)}
-
-/* botones */
-.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--texto);font-weight:700;font-size:1rem;text-decoration:none;border-radius:999px;padding:14px 24px;border:0;cursor:pointer;line-height:1.1;position:relative;transition:transform .2s ease, box-shadow .2s ease, background .2s ease}
-.btn svg{width:20px;height:20px;flex-shrink:0}
-.btn-wa{background:var(--dorado);color:var(--carbon);box-shadow:0 6px 24px -8px rgba(201,162,74,.6)}
-.btn-wa:hover{background:var(--dorado-claro);transform:translateY(-2px);box-shadow:0 10px 30px -8px rgba(226,196,126,.75)}
-.btn-wa .chispa{position:absolute;width:4px;height:4px;border-radius:50%;background:var(--dorado-claro);opacity:0;pointer-events:none}
-.btn-wa:hover .chispa{animation:chispa 1s ease-out infinite}
-.btn-wa .chispa:nth-of-type(2){animation-delay:.3s!important;left:30%}
-.btn-wa .chispa:nth-of-type(3){animation-delay:.6s!important;left:70%}
-.btn-wa .chispa{left:50%;top:0}
-@keyframes chispa{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-26px) translateX(6px)}}
-.btn-linea{background:transparent;color:var(--en-oscuro);box-shadow:inset 0 0 0 1.5px rgba(239,229,214,.4)}
-.btn-linea:hover{box-shadow:inset 0 0 0 1.5px var(--dorado-claro);color:var(--dorado-claro)}
-
-/* portada */
-.portada .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-block:56px 72px}
-.portada .eyebrow{color:var(--dorado-claro);display:flex;align-items:center;gap:10px}
-.portada .eyebrow::before{content:"";width:28px;height:2px;background:var(--dorado)}
-.portada h1{font-size:clamp(2.6rem,6vw,4.6rem);font-weight:800;letter-spacing:-.01em;margin-top:18px;color:var(--en-oscuro)}
-.portada h1 em{font-style:italic;font-weight:500;color:var(--dorado-claro)}
-.portada .bajada{font-size:1.2rem;color:var(--en-oscuro-suave);max-width:34em;margin-top:20px}
-.portada .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.portada .datos{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:.95rem;color:var(--en-oscuro-suave)}
-.portada .datos span{display:flex;align-items:center;gap:8px}
-.portada .datos span::before{content:"";width:7px;height:7px;transform:rotate(45deg);background:var(--dorado)}
-.horno{position:relative;justify-self:center;width:100%;max-width:460px}
-.horno .boca{position:relative;border-radius:50% 50% 10px 10px / 34% 34% 10px 10px;overflow:hidden;aspect-ratio:4/5;max-width:100%;
-  box-shadow:0 0 0 10px var(--carbon-2),0 0 0 12px rgba(201,162,74,.5),0 40px 80px -30px rgba(0,0,0,.8)}
-.horno .boca img{width:100%;height:100%;object-fit:cover;animation:encender 2.4s ease-out both}
-.horno .boca::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 60% at 50% 105%,rgba(255,140,50,.35),transparent 60%);mix-blend-mode:screen;animation:brasa 5s ease-in-out infinite alternate}
-@keyframes encender{from{filter:saturate(.35) brightness(.7) hue-rotate(-12deg)}to{filter:none}}
-@keyframes brasa{from{opacity:.55}to{opacity:1}}
-.sello-giro{position:absolute;left:-34px;bottom:44px;width:136px;height:136px;color:var(--carbon)}
-.sello-giro .disco{position:absolute;inset:0;border-radius:50%;background:var(--dorado);box-shadow:0 10px 30px -10px rgba(0,0,0,.7)}
-.sello-giro svg{position:absolute;inset:0;width:100%;height:100%;will-change:transform}
-.sello-giro b{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;font-size:1rem;line-height:1.05;padding:30px}
-
-/* franja de datos */
-.franja{background:var(--carbon-2);color:var(--dorado-claro);border-block:1px solid rgba(201,162,74,.25)}
-.franja .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 28px;padding-block:14px;font-weight:500;font-size:.98rem;text-align:center}
-.franja span{display:flex;align-items:center;gap:8px}
-.franja span+span::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--dorado)}
-
-/* secciones */
-.sec{padding-block:88px}
-.sec-cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:44px}
-.sec-cab .intro{font-size:1.12rem;max-width:36em}
-.fogon .sec-cab .intro{color:var(--en-oscuro-suave)}
-.aviso{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:.9rem;padding:6px 12px;border-radius:999px}
-.fogon .aviso{background:rgba(201,162,74,.14);color:var(--dorado-claro)}
-.aviso svg{width:16px;height:16px}
-
-/* copetín */
-.bandeja{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.plato{display:flex;flex-direction:column;gap:14px}
-.plato .foto{position:relative;border-radius:var(--radio);overflow:hidden;aspect-ratio:4/5;background:var(--carbon-2)}
-.plato .foto img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease, filter .6s ease}
-.plato:hover .foto img{transform:scale(1.04);filter:saturate(1.08) brightness(1.03)}
-.plato h3{font-size:1.5rem;font-weight:700}
-.plato p{color:var(--en-oscuro-suave);font-size:1rem}
-.plato .pie{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding-top:4px;border-top:1px dashed rgba(239,229,214,.14);padding-top:12px}
-.consultar{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.95rem;text-decoration:none;color:var(--dorado-claro)}
-.consultar:hover{text-decoration:underline;text-underline-offset:3px}
-.consultar svg{width:16px;height:16px}
-.marcar{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.9rem;font-weight:500;background:none;border:0;color:var(--tinta-suave);cursor:pointer;padding:4px 0}
-.marcar .caja{width:18px;height:18px;border-radius:5px;box-shadow:inset 0 0 0 1.5px currentColor;display:grid;place-items:center}
-.marcar[aria-pressed="true"]{color:var(--adobe-osc)}
-.marcar[aria-pressed="true"] .caja{background:var(--adobe);box-shadow:none}
-.marcar[aria-pressed="true"] .caja::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
-.fogon .marcar{color:var(--en-oscuro-suave)}
-.fogon .marcar[aria-pressed="true"]{color:var(--dorado-claro)}
-.fogon .marcar[aria-pressed="true"] .caja{background:var(--dorado)}
-.fogon .marcar[aria-pressed="true"] .caja::after{border-color:var(--carbon)}
-
-/* cenas */
-.pernil{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:start}
-.pernil .foto{position:relative;border-radius:50% 50% var(--radio) var(--radio) / 26% 26% var(--radio) var(--radio);overflow:hidden;aspect-ratio:4/5;box-shadow:0 0 0 1px rgba(201,162,74,.35)}
-.pernil .foto img{width:100%;height:100%;object-fit:cover}
-.pernil h3{font-size:2.2rem;font-weight:800;color:var(--en-oscuro)}
-.pernil .lead{color:var(--en-oscuro-suave);margin-top:10px;max-width:34em}
-.pizarra{margin-top:26px;background:var(--carbon-2);border:1px solid rgba(201,162,74,.22);border-radius:var(--radio);padding:8px 8px}
-.pizarra table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.pizarra th{font-weight:500;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--en-oscuro-suave);text-align:left;padding:10px 12px}
-.pizarra td{padding:12px;border-top:1px dashed rgba(239,229,214,.12)}
-.pizarra td:first-child{font-family:var(--display);font-weight:700;font-size:1.25rem;color:var(--dorado-claro);white-space:nowrap}
-.pizarra tr.activo td{background:rgba(201,162,74,.1)}
-.pizarra tr.activo td:first-child{box-shadow:inset 3px 0 0 var(--dorado)}
-.pizarra .elegir{font:inherit;font-size:.9rem;font-weight:700;background:none;border:1px solid rgba(201,162,74,.5);color:var(--dorado-claro);border-radius:999px;padding:6px 12px;cursor:pointer;white-space:nowrap}
-.pizarra .elegir:hover,.pizarra tr.activo .elegir{background:var(--dorado);color:var(--carbon)}
-.tabla-scroll{overflow-x:auto}
-.calc{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:18px;padding:16px 18px;border-radius:var(--radio);background:rgba(201,162,74,.08);border:1px solid rgba(201,162,74,.35)}
-.calc label{font-weight:700}
-.calc input{width:96px;font:inherit;font-weight:700;font-size:1.1rem;padding:8px 12px;border-radius:10px;border:1px solid rgba(239,229,214,.3);background:var(--carbon);color:var(--en-oscuro)}
-.calc output{flex-basis:100%;color:var(--en-oscuro)}
-.calc output b{color:var(--dorado-claro)}
-.elecciones{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
-.elecciones h4{margin:0 0 10px;font-family:var(--display);font-size:1.2rem;font-weight:700;color:var(--en-oscuro)}
-.elecciones h4 small{font-family:var(--texto);font-weight:400;font-size:.85rem;color:var(--en-oscuro-suave);margin-left:6px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font:inherit;font-size:.92rem;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid rgba(239,229,214,.25);background:transparent;color:var(--en-oscuro);cursor:pointer;transition:all .2s ease}
-.chip:hover{border-color:var(--dorado)}
-.chip[aria-pressed="true"]{background:var(--dorado);border-color:var(--dorado);color:var(--carbon);font-weight:700}
-.pernil .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.otros{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:72px}
-.otro{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center;padding:16px;border-radius:var(--radio);background:var(--carbon-2);border:1px solid rgba(239,229,214,.08)}
-.otro img{width:150px;height:170px;object-fit:cover;border-radius:10px}
-.otro h3{font-size:1.5rem;font-weight:700}
-.otro p{color:var(--en-oscuro-suave);margin-top:6px;font-size:.98rem}
-.otro .pie{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:12px}
-.fogon .consultar{color:var(--dorado-claro)}
-
-/* dulces */
-.dulces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
-.dulce{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
-.dulce .foto{border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 0 0 8px var(--carbon-0),0 0 0 9px rgba(201,162,74,.5)}
-.dulce .foto img{width:100%;height:100%;object-fit:cover}
-.dulce h3{font-size:1.6rem;font-weight:700}
-.dulce p{color:var(--en-oscuro-suave);margin-top:6px}
-.dulce .pie{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:14px}
-
-/* momentos */
-.momentos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.momento{display:flex;flex-direction:column;border-radius:var(--radio);overflow:hidden;background:var(--carbon-2);border:1px solid rgba(239,229,214,.08)}
-.momento .collage{display:grid;grid-template-columns:1fr 1fr;gap:3px;aspect-ratio:16/10}
-.momento .collage img{width:100%;height:100%;object-fit:cover}
-.momento .cuerpo{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.momento h3{font-size:1.7rem;font-weight:800;color:var(--en-oscuro)}
-.momento p{color:var(--en-oscuro-suave)}
-.momento ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:4px}
-.momento li{display:flex;gap:10px;align-items:baseline}
-.momento li::before{content:"";width:6px;height:6px;flex-shrink:0;transform:rotate(45deg) translateY(-2px);background:var(--dorado)}
-.momento .btn{margin-top:auto;align-self:flex-start}
-
-/* armador */
-.armador{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:start}
-.form{display:flex;flex-direction:column;gap:22px}
-.campo{display:flex;flex-direction:column;gap:8px}
-.campo>label,.campo>span{font-weight:700;font-size:1rem}
-.fila{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.form input,.form select,.form textarea{font:inherit;font-size:1rem;padding:11px 14px;border-radius:10px;border:1.5px solid rgba(239,229,214,.18);background:var(--carbon-2);color:var(--en-oscuro);width:100%;color-scheme:dark}
-.form ::placeholder{color:rgba(191,177,160,.6)}
-.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--dorado);outline:none;box-shadow:0 0 0 3px rgba(201,162,74,.2)}
-.seg{display:flex;flex-wrap:wrap;gap:8px}
-.seg button{font:inherit;font-weight:500;padding:9px 16px;border-radius:999px;border:1.5px solid rgba(239,229,214,.22);background:transparent;color:var(--en-oscuro);cursor:pointer}
-.seg button:hover{border-color:var(--dorado)}
-.seg button[aria-pressed="true"]{background:var(--dorado);border-color:var(--dorado);color:var(--carbon);font-weight:700}
-.lista-prod{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 18px}
-.lista-prod .grupo{grid-column:1/-1;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--dorado-claro);margin-top:6px}
-.ticket{position:sticky;top:calc(env(safe-area-inset-top,0px) + 86px);background:var(--carbon-2);color:var(--en-oscuro);border-radius:var(--radio);padding:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);border:1px solid rgba(201,162,74,.3)}
-.ticket h3{font-size:1.4rem;font-weight:700}
-.ticket .msg{margin-top:14px;padding:16px;border-radius:12px;background:#1F3329;color:#E2EEDD;font-size:.98rem;white-space:pre-wrap;line-height:1.5;min-height:120px;position:relative}
-.ticket .msg::after{content:"";position:absolute;right:-6px;top:14px;border:8px solid transparent;border-left-color:#1F3329;border-right:0}
-.estado{margin-top:14px;font-size:.95rem;padding:10px 14px;border-radius:10px;display:flex;gap:10px;align-items:flex-start}
-.estado.ok{background:rgba(102,112,79,.25);color:#CBD5B5}
-.estado.alerta{background:rgba(180,88,59,.22);color:#F2BCA6}
-.estado svg{width:18px;height:18px;flex-shrink:0;margin-top:2px}
-.ticket .acciones{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.ticket .numero{margin-top:14px;font-size:.9rem;color:var(--en-oscuro-suave)}
-.ticket .numero b{user-select:all;color:var(--dorado-claro)}
-
-/* agustín */
-.quien{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:center}
-.retrato{position:relative;justify-self:center;width:100%;max-width:420px;margin:0}
-.retrato .arco{border-radius:50% 50% 10px 10px / 34% 34% 10px 10px;overflow:hidden;aspect-ratio:4/5;max-width:100%;box-shadow:0 0 0 10px var(--carbon-2),0 0 0 12px rgba(201,162,74,.5),0 40px 80px -30px rgba(0,0,0,.8)}
-.retrato .arco img{width:100%;height:100%;object-fit:cover}
-.retrato .sello{position:absolute;right:-28px;bottom:-28px;width:150px;height:150px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.6))}
-.retrato figcaption{position:absolute;left:18px;bottom:18px;max-width:60%;font-family:var(--display);font-style:italic;font-size:1.05rem;color:var(--en-oscuro);background:rgba(23,19,16,.78);padding:8px 14px;border-radius:10px;backdrop-filter:blur(4px)}
-.quien .eyebrow{color:var(--dorado-claro)}
-.quien h2{font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:800;margin-top:12px}
-.quien h2 span{display:block;font-size:.5em;font-weight:500;font-style:italic;color:var(--dorado-claro);margin-top:8px}
-.quien .bio{color:var(--en-oscuro-suave);margin-top:20px;max-width:36em;display:flex;flex-direction:column;gap:12px}
-.firma{font-family:var(--firma);font-size:3.4rem;color:var(--dorado);line-height:1;margin-top:18px;transform:rotate(-4deg);transform-origin:left}
-.libreta{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
-.cert{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;align-items:center;text-align:left;font:inherit;color:inherit;background:var(--carbon-2);border:1px solid rgba(201,162,74,.28);border-radius:12px;padding:12px;cursor:zoom-in;transition:border-color .2s ease, transform .2s ease}
-.cert:hover{border-color:var(--dorado);transform:translateY(-2px)}
-.cert img{width:84px;height:62px;object-fit:cover;border-radius:6px;background:#fff}
-.cert b{display:block;font-family:var(--display);font-size:1.08rem;color:var(--en-oscuro)}
-.cert span{font-size:.88rem;color:var(--en-oscuro-suave);display:block;line-height:1.35}
-.visor{position:fixed;inset:0;z-index:100;background:rgba(15,12,10,.92);display:grid;place-items:center;padding:max(20px,env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) max(20px,env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
-.visor[hidden]{display:none}
-.visor img{max-height:86vh;width:auto;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-.visor button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 16px);right:calc(env(safe-area-inset-right,0px) + 16px);font:inherit;font-weight:700;background:var(--dorado);color:var(--carbon);border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
-
-/* cómo pedir */
-.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;counter-reset:paso}
-.paso{position:relative;padding-top:66px}
-.paso::before{counter-increment:paso;content:counter(paso);position:absolute;top:0;left:0;width:50px;height:50px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--carbon);background:var(--dorado);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
-.paso h3{font-size:1.45rem;font-weight:700}
-.paso p{color:var(--en-oscuro-suave);margin-top:8px}
-.faq{margin-top:64px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
-.faq details{border-top:1px solid rgba(239,229,214,.14);padding-block:16px}
-.faq summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-family:var(--texto);color:var(--dorado);font-size:1.4rem;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{color:var(--en-oscuro-suave);margin-top:10px}
-
-/* pie */
-.pie-pag .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center;padding-block:56px calc(56px + env(safe-area-inset-bottom,0px))}
-.pie-pag img{width:120px;height:120px}
-.pie-pag h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800}
-.pie-pag p{color:var(--en-oscuro-suave);margin-top:8px}
-.tel{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.tel .num{font-family:var(--display);font-weight:700;font-size:1.6rem;color:var(--dorado-claro);user-select:all;font-variant-numeric:tabular-nums}
-.copiar{font:inherit;font-size:.9rem;font-weight:500;background:none;border:1px solid rgba(239,229,214,.3);color:var(--en-oscuro-suave);border-radius:999px;padding:6px 14px;cursor:pointer}
-.copiar:hover{border-color:var(--dorado);color:var(--dorado-claro)}
-.creditos{border-top:1px solid rgba(239,229,214,.08);font-size:.85rem;color:var(--en-oscuro-suave)}
-.creditos .wrap{padding-block:16px}
-
-/* whatsapp flotante */
-.wa-flot{position:fixed;z-index:70;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:var(--dorado);color:var(--carbon);display:none;place-items:center;box-shadow:0 10px 30px -6px rgba(0,0,0,.55)}
-.wa-flot svg{width:30px;height:30px}
-
-/* aparecer al hacer scroll: sólo si JS lo activa, y sólo para lo que está fuera de pantalla */
-.js .pre{opacity:0;transform:translateY(18px)}
-.js .pre img{filter:saturate(.4) brightness(.8)}
-.js .aparece{opacity:1;transform:none;transition:opacity .8s ease, transform .8s ease}
-.js .aparece img{transition:filter 1.4s ease .2s, transform .6s ease}
-
-@media (max-width:960px){
-  .nav{display:none}
-  .marca{margin-right:auto}
-  .portada .wrap{grid-template-columns:1fr;gap:40px;padding-block:36px 56px}
-  .horno{max-width:400px}
-  .sec-cab{grid-template-columns:1fr;align-items:start}
-  .bandeja{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pernil,.armador,.quien,.portada .wrap,.sec-cab{grid-template-columns:minmax(0,1fr)}
-  .pernil .foto{max-width:440px}
-  .otros,.dulces,.momentos{grid-template-columns:1fr}
-  .momentos{max-width:560px}
-  .ticket{position:static}
-  .pasos{grid-template-columns:1fr}
-  .faq{grid-template-columns:1fr}
-  .pie-pag .wrap{grid-template-columns:1fr;justify-items:start}
-  .tel{align-items:flex-start}
-  .wa-flot{display:grid}
-  .cab .btn-wa{display:none}
-}
-@media (max-width:560px){
-  .sec{padding-block:64px}
-  .bandeja{grid-template-columns:1fr 1fr;gap:18px}
-  .plato h3{font-size:1.2rem}
-  .plato p{font-size:.92rem}
-  .plato .pie{flex-direction:column;align-items:flex-start;gap:6px}
-  .elecciones,.fila,.lista-prod,.libreta{grid-template-columns:1fr}
-  .otro{grid-template-columns:110px minmax(0,1fr)}
-  .otro img{width:110px;height:140px}
-  .dulce{grid-template-columns:120px minmax(0,1fr);gap:18px}
-  .retrato .sello{width:110px;height:110px;right:-6px;bottom:-20px}
-  .sello-giro{width:110px;height:110px;left:-8px;bottom:24px}
-  .sello-giro b{font-size:.82rem;padding:24px}
-  .pizarra td,.pizarra th{padding:10px 8px}
-  .pizarra td:first-child{font-size:1.1rem}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .js .pre{opacity:1;transform:none}
-  .js .pre img{filter:none}
-}
-</style>
+<link rel="stylesheet" href="assets/css/estilos.css">
 </head>
 <body>
+<!-- Íconos reutilizables: se usan con <svg><use href="#id"/></svg> y toman el color del texto -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-whatsapp-simple" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></symbol>
+</svg>
+
 
 <header class="cab">
   <div class="wrap">
     <a class="marca" href="#inicio" aria-label="FA, ir al inicio">
-      <img src="img/logo-sello.png" alt="" width="46" height="46">
+      <img src="assets/img/marca/logo-sello.png" alt="" width="46" height="46">
       <span>Agustín Arias<small>Catering para eventos · Salta</small></span>
     </a>
     <nav class="nav" aria-label="Secciones">
@@ -353,7 +50,7 @@ p{margin:0}
       <a href="#pedir">Cómo pedir</a>
     </nav>
     <a class="btn btn-wa" data-wa="Hola Agustín, quiero hacer una consulta." href="#" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-whatsapp"/></svg>
       Pedí por WhatsApp<i class="chispa"></i><i class="chispa"></i><i class="chispa"></i>
     </a>
   </div>
@@ -369,7 +66,7 @@ p{margin:0}
         <p class="bajada">Soy Agustín y cocino para que tu evento salga redondo. Vos invitás, yo me encargo de la comida.</p>
         <div class="acciones">
           <a class="btn btn-wa" data-wa="Hola Agustín, quiero consultar por un pedido para un evento." href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-whatsapp"/></svg>
             Pedí por WhatsApp<i class="chispa"></i><i class="chispa"></i><i class="chispa"></i>
           </a>
           <a class="btn btn-linea" href="#copetin">Ver lo que cocino</a>
@@ -380,7 +77,7 @@ p{margin:0}
         </div>
       </div>
       <div class="horno">
-        <div class="boca"><img src="img/pernil.jpg" alt="Pernil al horno decorado con rodajas de limón sobre hojas de lechuga" width="900" height="1200"></div>
+        <div class="boca"><img src="assets/img/productos/pernil.jpg" alt="Pernil al horno decorado con rodajas de limón sobre hojas de lechuga" width="900" height="1200"></div>
         <div class="sello-giro" aria-hidden="true">
           <div class="disco"></div>
           <svg viewBox="0 0 100 100" id="selloTexto"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text font-family="Alegreya Sans, sans-serif" font-size="8.4" font-weight="700" letter-spacing="2.2" fill="#1F1A17"><textPath href="#circ">· SABORES QUE REÚNEN MOMENTOS</textPath></text></svg>
@@ -409,45 +106,45 @@ p{margin:0}
         </div>
         <div>
           <p class="intro">Bandejas para picar de pie, conversar y volver a servirse. Combiná lo que quieras y te armo las cantidades según los invitados.</p>
-          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pedí con 1 semana de anticipación</span>
+          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-reloj"/></svg>Pedí con 1 semana de anticipación</span>
         </div>
       </div>
       <div class="bandeja">
         <article class="plato">
-          <div class="foto"><img src="img/empanadas.jpg" alt="Empanadas horneadas, doradas, apiladas en una bandeja" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/empanadas.jpg" alt="Empanadas horneadas, doradas, apiladas en una bandeja" loading="lazy" width="900" height="1200"></div>
           <h3>Empanadas</h3>
           <p>Horneadas y bien doradas, como en las mesas del norte.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por empanadas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Empanadas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por empanadas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Empanadas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
         <article class="plato">
-          <div class="foto"><img src="img/chips-pollo.jpg" alt="Chips de pollo con lechuga y tomate sobre una bandeja" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/chips-pollo.jpg" alt="Chips de pollo con lechuga y tomate sobre una bandeja" loading="lazy" width="900" height="1200"></div>
           <h3>Chips de pollo</h3>
           <p>Pancitos chip rellenos de pollo, lechuga y tomate.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por chips de pollo para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Chips de pollo" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por chips de pollo para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Chips de pollo" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
         <article class="plato">
-          <div class="foto"><img src="img/pizzetas.jpg" alt="Pizzetas con salsa, queso y orégano" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/pizzetas.jpg" alt="Pizzetas con salsa, queso y orégano" loading="lazy" width="900" height="1200"></div>
           <h3>Pizzetas</h3>
           <p>Masa casera con salsa, queso y orégano.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por pizzetas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Pizzetas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por pizzetas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Pizzetas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
         <article class="plato">
-          <div class="foto"><img src="img/miga.jpg" alt="Sándwiches de miga de jamón y queso cortados en triángulos" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/miga.jpg" alt="Sándwiches de miga de jamón y queso cortados en triángulos" loading="lazy" width="900" height="1200"></div>
           <h3>Sándwiches de miga</h3>
           <p>Triples de jamón y queso, y de tomate, cortados en triángulo.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por sándwiches de miga para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Sándwiches de miga" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por sándwiches de miga para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Sándwiches de miga" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
         <article class="plato">
-          <div class="foto"><img src="img/minipanchos.jpg" alt="Bandeja llena de minipanchos" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/minipanchos.jpg" alt="Bandeja llena de minipanchos" loading="lazy" width="900" height="1200"></div>
           <h3>Minipanchos</h3>
           <p>El clásico que vuela primero en cualquier cumpleaños.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por minipanchos para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Minipanchos" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por minipanchos para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Minipanchos" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
         <article class="plato">
-          <div class="foto"><img src="img/salchichas-envueltas.jpg" alt="Salchichas envueltas en masa horneada" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/salchichas-envueltas.jpg" alt="Salchichas envueltas en masa horneada" loading="lazy" width="900" height="1200"></div>
           <h3>Salchichas envueltas</h3>
           <p>Salchicha envuelta en masa y horneada hasta dorar.</p>
-          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por salchichas envueltas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Salchichas envueltas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+          <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por salchichas envueltas para copetín." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Salchichas envueltas" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
         </article>
       </div>
     </div>
@@ -464,12 +161,12 @@ p{margin:0}
         </div>
         <div>
           <p class="intro">El plato que pone a todos alrededor de la mesa. Pernil al horno con panes brioche, guarniciones y salsas, o arrollado relleno para una cena más tranquila.</p>
-          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pedí con 2 días de anticipación</span>
+          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-reloj"/></svg>Pedí con 2 días de anticipación</span>
         </div>
       </div>
 
       <div class="pernil">
-        <div class="foto"><img src="img/pernil-salsa.jpg" alt="Pernil con limones, pancitos brioche y un pote de salsa con la etiqueta de FA" loading="lazy" width="900" height="1200"></div>
+        <div class="foto"><img src="assets/img/productos/pernil-salsa.jpg" alt="Pernil con limones, pancitos brioche y un pote de salsa con la etiqueta de FA" loading="lazy" width="900" height="1200"></div>
         <div>
           <h3>Pernil</h3>
           <p class="lead">Elegí el tamaño según tus invitados. Todos salen con panes brioche y acompañamientos a elección.</p>
@@ -498,7 +195,7 @@ p{margin:0}
           </div>
           <div class="acciones">
             <a class="btn btn-wa" id="waPernil" href="#" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-whatsapp-simple"/></svg>
               Consultar este pernil<i class="chispa"></i><i class="chispa"></i><i class="chispa"></i>
             </a>
           </div>
@@ -507,19 +204,19 @@ p{margin:0}
 
       <div class="otros">
         <article class="otro">
-          <img src="img/arrollado.jpg" alt="Arrollado relleno cortado, sobre hojas de lechuga y decorado con una flor de tomate" loading="lazy" width="900" height="1200">
+          <img src="assets/img/productos/arrollado.jpg" alt="Arrollado relleno cortado, sobre hojas de lechuga y decorado con una flor de tomate" loading="lazy" width="900" height="1200">
           <div>
             <h3>Arrollado relleno</h3>
             <p>Para una cena o un evento con mesa servida. Consultá rellenos y tamaños.</p>
-            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el arrollado relleno." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Arrollado relleno" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el arrollado relleno." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Arrollado relleno" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
           </div>
         </article>
         <article class="otro">
-          <img src="img/pancitos.jpg" alt="Pila de pancitos brioche dorados" loading="lazy" width="900" height="1200">
+          <img src="assets/img/productos/pancitos.jpg" alt="Pila de pancitos brioche dorados" loading="lazy" width="900" height="1200">
           <div>
             <h3>Panes brioche</h3>
             <p>Vienen con cada pernil, recién horneados. También los podés encargar solos, por cantidad.</p>
-            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero encargar panes brioche solos." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Panes brioche" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero encargar panes brioche solos." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Panes brioche" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
           </div>
         </article>
       </div>
@@ -537,24 +234,24 @@ p{margin:0}
         </div>
         <div>
           <p class="intro">Para cerrar la mesa con algo fresco. Cheesecakes enteros o individuales.</p>
-          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pedí con 2 días de anticipación</span>
+          <span class="aviso"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-reloj"/></svg>Pedí con 2 días de anticipación</span>
         </div>
       </div>
       <div class="dulces">
         <article class="dulce">
-          <div class="foto"><img src="img/cheesecake-frutos-rojos.jpg" alt="Cheesecake entero cubierto de frutos rojos" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/cheesecake-frutos-rojos.jpg" alt="Cheesecake entero cubierto de frutos rojos" loading="lazy" width="900" height="1200"></div>
           <div>
             <h3>Cheesecake de frutos rojos</h3>
             <p>Base crocante, crema de queso y una capa generosa de frutos rojos.</p>
-            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el cheesecake de frutos rojos." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Cheesecake de frutos rojos" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el cheesecake de frutos rojos." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Cheesecake de frutos rojos" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
           </div>
         </article>
         <article class="dulce">
-          <div class="foto"><img src="img/cheesecake-durazno.jpg" alt="Dos cheesecakes individuales con duraznos" loading="lazy" width="900" height="1200"></div>
+          <div class="foto"><img src="assets/img/productos/cheesecake-durazno.jpg" alt="Dos cheesecakes individuales con duraznos" loading="lazy" width="900" height="1200"></div>
           <div>
             <h3>Cheesecake de durazno</h3>
             <p>Crema de queso suave con duraznos por encima.</p>
-            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el cheesecake de durazno." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button class="marcar" type="button" data-prod="Cheesecake de durazno" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
+            <div class="pie"><a class="consultar" data-wa="Hola Agustín, quiero consultar por el cheesecake de durazno." href="#" target="_blank" rel="noopener">Consultar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-flecha"/></svg></a><button class="marcar" type="button" data-prod="Cheesecake de durazno" aria-pressed="false"><span class="caja"></span>Sumar al pedido</button></div>
           </div>
         </article>
       </div>
@@ -574,7 +271,7 @@ p{margin:0}
       </div>
       <div class="momentos">
         <article class="momento">
-          <div class="collage"><img src="img/minipanchos.jpg" alt="" loading="lazy"><img src="img/pizzetas.jpg" alt="" loading="lazy"></div>
+          <div class="collage"><img src="assets/img/productos/minipanchos.jpg" alt="" loading="lazy"><img src="assets/img/productos/pizzetas.jpg" alt="" loading="lazy"></div>
           <div class="cuerpo">
             <h3>Cumpleaños</h3>
             <p>Mesa para picar toda la tarde, con algo dulce para la vela.</p>
@@ -583,7 +280,7 @@ p{margin:0}
           </div>
         </article>
         <article class="momento">
-          <div class="collage"><img src="img/pernil-bandeja.jpg" alt="" loading="lazy"><img src="img/cheesecake-durazno.jpg" alt="" loading="lazy"></div>
+          <div class="collage"><img src="assets/img/productos/pernil-bandeja.jpg" alt="" loading="lazy"><img src="assets/img/productos/cheesecake-durazno.jpg" alt="" loading="lazy"></div>
           <div class="cuerpo">
             <h3>Reuniones</h3>
             <p>Familia o amigos alrededor de una mesa, sin que nadie se pase el día cocinando.</p>
@@ -592,7 +289,7 @@ p{margin:0}
           </div>
         </article>
         <article class="momento">
-          <div class="collage"><img src="img/empanadas-bandeja.jpg" alt="" loading="lazy"><img src="img/arrollado.jpg" alt="" loading="lazy"></div>
+          <div class="collage"><img src="assets/img/productos/empanadas-bandeja.jpg" alt="" loading="lazy"><img src="assets/img/productos/arrollado.jpg" alt="" loading="lazy"></div>
           <div class="cuerpo">
             <h3>Eventos</h3>
             <p>Casamientos, egresos, aniversarios o eventos de empresa. Lo armo a medida.</p>
@@ -645,7 +342,7 @@ p{margin:0}
           <div class="estado ok" id="estado"></div>
           <div class="acciones">
             <a class="btn btn-wa" id="waArmado" href="#" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-whatsapp-simple"/></svg>
               Enviar por WhatsApp<i class="chispa"></i><i class="chispa"></i><i class="chispa"></i>
             </a>
             <button class="btn btn-linea" type="button" id="copiarMsg">Copiar mensaje</button>
@@ -661,9 +358,9 @@ p{margin:0}
   <section class="sec fogon" id="agustin">
     <div class="wrap quien">
       <figure class="retrato">
-        <div class="arco"><img src="img/pancitos.jpg" alt="Pila de pancitos brioche recién horneados" loading="lazy" width="900" height="1200"></div>
+        <div class="arco"><img src="assets/img/productos/pancitos.jpg" alt="Pila de pancitos brioche recién horneados" loading="lazy" width="900" height="1200"></div>
         <figcaption>Cada tanda sale de mi cocina</figcaption>
-        <img class="sello" src="img/logo-sello.png" alt="" width="150" height="150">
+        <img class="sello" src="assets/img/marca/logo-sello.png" alt="" width="150" height="150">
       </figure>
       <div>
         <p class="eyebrow">Quién cocina</p>
@@ -674,12 +371,12 @@ p{margin:0}
         </div>
         <p class="firma" aria-hidden="true">Agustín</p>
         <div class="libreta">
-          <button class="cert" type="button" data-img="img/certificado-salta.jpg" data-alt="Certificado de aprobación de Gastronómico Profesional, IGI Salta">
-            <img src="img/certificado-salta.jpg" alt="" loading="lazy">
+          <button class="cert" type="button" data-img="assets/img/certificados/certificado-igi-salta.jpg" data-alt="Certificado de aprobación de Gastronómico Profesional, IGI Salta">
+            <img src="assets/img/certificados/certificado-igi-salta.jpg" alt="" loading="lazy">
             <span><b>Gastronómico Profesional</b>Instituto Gastronómico Internacional · Salta, 2026</span>
           </button>
-          <button class="cert" type="button" data-img="img/certificado-uflo.jpg" data-alt="Certificado de Profesional Gastronómico, IGI y Universidad de Flores">
-            <img src="img/certificado-uflo.jpg" alt="" loading="lazy">
+          <button class="cert" type="button" data-img="assets/img/certificados/certificado-igi-uflo.jpg" data-alt="Certificado de Profesional Gastronómico, IGI y Universidad de Flores">
+            <img src="assets/img/certificados/certificado-igi-uflo.jpg" alt="" loading="lazy">
             <span><b>Profesional Gastronómico</b>IGI + Universidad de Flores · 400 horas, 2026</span>
           </button>
         </div>
@@ -716,7 +413,7 @@ p{margin:0}
 <footer class="pie-pag fogon">
   <div class="filete" aria-hidden="true"></div>
   <div class="wrap">
-    <img src="img/logo-sello.png" alt="FA, Sabores que reúnen momentos" width="120" height="120">
+    <img src="assets/img/marca/logo-sello.png" alt="FA, Sabores que reúnen momentos" width="120" height="120">
     <div>
       <h2>¿Tenés un momento para reunir?</h2>
       <p>Pedidos y consultas sólo por WhatsApp. Salta, Argentina.</p>
@@ -733,7 +430,7 @@ p{margin:0}
 </footer>
 
 <a class="wa-flot" data-wa="Hola Agustín, quiero hacer una consulta." href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-whatsapp"/></svg>
 </a>
 
 <div class="visor" id="visor" hidden role="dialog" aria-modal="true" aria-label="Certificado ampliado">
@@ -741,156 +438,6 @@ p{margin:0}
   <img id="visorImg" src="" alt="">
 </div>
 
-<script>
-(function(){
-  const WA = '5493875792424';
-  const waLink = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
-  document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa));
-
-  /* ---------- pernil ---------- */
-  const TAM = [{kg:5,panes:50,ac:3},{kg:6,panes:70,ac:3},{kg:7,panes:90,ac:3},{kg:8,panes:110,ac:4},{kg:10,panes:140,ac:5},{kg:12,panes:170,ac:5}];
-  const PANES_POR_PERSONA = 3; // confirmado por Cele
-  const GUARN = ['Cebolla caramelizada en vino tinto','Criolla','Aceituna en rodaja','Cebolla morada encurtida'];
-  const SALSAS = ['Apio','Aceituna','Ajo','Choclo','Morrón','Ají'];
-  let tam = TAM[2]; const gSel = new Set(), sSel = new Set();
-  const tbody = document.getElementById('tamanos');
-  tbody.innerHTML = TAM.map((t,i)=>`<tr data-i="${i}"><td>${t.kg} kg</td><td>${t.panes} panes</td><td>${t.ac} a elección</td><td><button type="button" class="elegir" data-i="${i}">Elegir</button></td></tr>`).join('');
-  function pintarPernil(){
-    tbody.querySelectorAll('tr').forEach(tr => {
-      const on = TAM[+tr.dataset.i]===tam; tr.classList.toggle('activo', on);
-      tr.querySelector('.elegir').textContent = on ? 'Elegido' : 'Elegir';
-      tr.querySelector('.elegir').setAttribute('aria-pressed', on);
-    });
-    while(gSel.size > tam.ac){ gSel.delete([...gSel].pop()); }
-    document.getElementById('cupo').textContent = `elegí hasta ${tam.ac} (${gSel.size}/${tam.ac})`;
-    document.querySelectorAll('#guarniciones .chip').forEach(b => b.setAttribute('aria-pressed', gSel.has(b.dataset.v)));
-    let msg = `Hola Agustín, quiero consultar por un pernil de ${tam.kg} kg (${tam.panes} panes).`;
-    if(gSel.size) msg += `\nGuarniciones: ${[...gSel].join(', ')}.`;
-    if(sSel.size) msg += `\nSalsas: ${[...sSel].join(', ')}.`;
-    msg += `\n¿Tenés disponibilidad para la fecha que te paso?`;
-    document.getElementById('waPernil').href = waLink(msg);
-  }
-  tbody.addEventListener('click', e => { const b = e.target.closest('.elegir'); if(!b) return; tam = TAM[+b.dataset.i]; pintarPernil(); });
-  const chips = (id, arr, set, max) => { const el = document.getElementById(id);
-    el.innerHTML = arr.map(v=>`<button type="button" class="chip" data-v="${v}" aria-pressed="false">${v}</button>`).join('');
-    el.addEventListener('click', e => { const b = e.target.closest('.chip'); if(!b) return; const v = b.dataset.v;
-      if(set.has(v)) set.delete(v); else { if(max && set.size >= max()) return; set.add(v); }
-      b.setAttribute('aria-pressed', set.has(v)); pintarPernil(); }); };
-  chips('guarniciones', GUARN, gSel, () => tam.ac);
-  chips('salsas', SALSAS, sSel, null);
-  const inv = document.getElementById('invitados'), sug = document.getElementById('sugerencia');
-  function sugerir(){
-    const n = Math.max(1, parseInt(inv.value,10) || 0);
-    const panes = n * PANES_POR_PERSONA;
-    const t = TAM.find(t => t.panes >= panes);
-    if(t){ tam = t; sug.innerHTML = `Para <b>${n} invitados</b> te recomiendo el <b>pernil de ${t.kg} kg</b>: ${t.panes} panes, unos ${PANES_POR_PERSONA} por persona.`; }
-    else { tam = TAM[TAM.length-1]; sug.innerHTML = `Para <b>${n} invitados</b> conviene combinar dos perniles o sumar copetín. Escribime y lo armamos juntos.`; }
-    pintarPernil();
-  }
-  inv.addEventListener('input', sugerir); sugerir();
-
-  /* ---------- armador de mesa ---------- */
-  const PRODS = {
-    'Copetín':['Empanadas','Chips de pollo','Pizzetas','Sándwiches de miga','Minipanchos','Salchichas envueltas'],
-    'Cenas y eventos':['Pernil','Arrollado relleno','Panes brioche'],
-    'Dulces':['Cheesecake de frutos rojos','Cheesecake de durazno']
-  };
-  const COPETIN = new Set(PRODS['Copetín']);
-  const elegidos = new Set();
-  const lista = document.getElementById('listaProd');
-  lista.innerHTML = Object.entries(PRODS).map(([g,ps]) => `<span class="grupo">${g}</span>` + ps.map(p=>`<button class="marcar" type="button" data-prod="${p}" aria-pressed="false"><span class="caja"></span>${p}</button>`).join('')).join('');
-  let momento = '';
-  const segM = document.getElementById('segMomento');
-  const $ = id => document.getElementById(id);
-  const hoy = new Date(); hoy.setHours(0,0,0,0);
-  const iso = d => d.toISOString().slice(0,10);
-  $('fFecha').min = iso(hoy);
-  
-  const fmt = d => d.toLocaleDateString('es-AR',{weekday:'long', day:'numeric', month:'long'});
-  const ICO_OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  const ICO_AL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.5"/></svg>';
-  function sincronizarMarcas(){
-    document.querySelectorAll('.marcar[data-prod]').forEach(b => b.setAttribute('aria-pressed', elegidos.has(b.dataset.prod)));
-  }
-  function armar(){
-    const n = parseInt($('fInvitados').value,10);
-    const f = $('fFecha').value ? new Date($('fFecha').value + 'T00:00:00') : null;
-    const nombre = $('fNombre').value.trim(), zona = $('fZona').value.trim(), nota = $('fNota').value.trim();
-    let m = `Hola Agustín${nombre ? ', soy ' + nombre : ''}. Quiero hacer un pedido`;
-    if(momento) m += ` para un${momento==='Reunión'?'a':''} ${momento.toLowerCase()}`;
-    m += '.';
-    if(n) m += `\nInvitados: ${n}.`;
-    if(f) m += `\nFecha: ${fmt(f)}.`;
-    if(elegidos.size) m += `\nMe interesa: ${[...elegidos].join(', ')}.`;
-    if(zona) m += `\nEntrega en: ${zona}.`;
-    if(nota) m += `\n${nota}`;
-    m += `\n¿Me pasás precio y disponibilidad?`;
-    $('msgPreview').textContent = m;
-    $('waArmado').href = waLink(m);
-    // anticipación
-    const est = $('estado');
-    const tieneCopetin = [...elegidos].some(p => COPETIN.has(p));
-    const dias = tieneCopetin ? 7 : 2;
-    if(!f){ est.className = 'estado ok'; est.innerHTML = ICO_OK + `<span>Elegí la fecha y te aviso si llego con la anticipación.</span>`; return; }
-    const dif = Math.round((f - hoy)/86400000);
-    if(dif >= dias){ est.className='estado ok'; est.innerHTML = ICO_OK + `<span>Llegás bien con la anticipación (${tieneCopetin ? '1 semana para copetín' : '2 días para cenas y dulces'}).</span>`; }
-    else { est.className='estado alerta'; est.innerHTML = ICO_AL + `<span>${tieneCopetin ? 'El copetín se pide con 1 semana de anticipación' : 'Las cenas y los dulces se piden con 2 días de anticipación'}. Para esa fecha puede que no llegue, pero escribime igual y vemos qué se puede hacer.</span>`; }
-  }
-  document.addEventListener('click', e => {
-    const b = e.target.closest('.marcar[data-prod]'); if(!b) return;
-    const p = b.dataset.prod; elegidos.has(p) ? elegidos.delete(p) : elegidos.add(p);
-    sincronizarMarcas(); armar();
-  });
-  segM.addEventListener('click', e => { const b = e.target.closest('button'); if(!b) return;
-    momento = momento === b.dataset.v ? '' : b.dataset.v;
-    segM.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v===momento)); armar(); });
-  ['fInvitados','fFecha','fNombre','fZona','fNota'].forEach(id => $(id).addEventListener('input', armar));
-  $('formPedido').addEventListener('submit', e => e.preventDefault());
-  const PRESET = {
-    'Cumpleaños':['Minipanchos','Pizzetas','Sándwiches de miga','Cheesecake de frutos rojos'],
-    'Reunión':['Pernil','Cheesecake de durazno'],
-    'Evento':['Empanadas','Sándwiches de miga','Pernil','Arrollado relleno','Cheesecake de frutos rojos']
-  };
-  document.querySelectorAll('[data-momento]').forEach(a => a.addEventListener('click', () => {
-    momento = a.dataset.momento; elegidos.clear(); PRESET[momento].forEach(p => elegidos.add(p));
-    segM.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v===momento));
-    sincronizarMarcas(); armar();
-  }));
-  sincronizarMarcas(); armar();
-
-  /* ---------- copiar ---------- */
-  function copiar(btn, texto, ok){
-    const prev = btn.textContent;
-    const listo = () => { btn.textContent = ok; setTimeout(() => btn.textContent = prev, 1800); };
-    try { navigator.clipboard.writeText(texto).then(listo, () => { seleccionar(); }); } catch(e){ seleccionar(); }
-    function seleccionar(){ const el = btn.id==='copiarNum' ? $('numero') : $('msgPreview'); const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = 'Seleccionado, copialo'; setTimeout(() => btn.textContent = prev, 2200); }
-  }
-  $('copiarMsg').addEventListener('click', e => copiar(e.currentTarget, $('msgPreview').textContent, 'Copiado'));
-  $('copiarNum').addEventListener('click', e => copiar(e.currentTarget, '3875792424', 'Número copiado'));
-
-  /* ---------- visor de certificados ---------- */
-  const visor = $('visor'), vImg = $('visorImg'); let volver = null;
-  document.querySelectorAll('.cert').forEach(b => b.addEventListener('click', () => { volver = b; vImg.src = b.dataset.img; vImg.alt = b.dataset.alt; visor.hidden = false; $('cerrarVisor').focus(); }));
-  const cerrar = () => { visor.hidden = true; if(volver) volver.focus(); };
-  $('cerrarVisor').addEventListener('click', cerrar);
-  visor.addEventListener('click', e => { if(e.target === visor) cerrar(); });
-  document.addEventListener('keydown', e => { if(e.key === 'Escape' && !visor.hidden) cerrar(); });
-
-  /* ---------- sello que gira con el scroll ---------- */
-  const sello = $('selloTexto');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!reduce){ let raf=0; addEventListener('scroll', () => { if(raf) return; raf = requestAnimationFrame(() => { sello.style.transform = `rotate(${scrollY*0.25}deg)`; raf = 0; }); }, {passive:true}); }
-
-  /* ---------- fotos que "se encienden" al entrar ---------- */
-  if('IntersectionObserver' in window && !reduce){
-    document.documentElement.classList.add('js');
-    const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add('aparece'); en.target.classList.remove('pre'); io.unobserve(en.target); } }), {rootMargin:'0px 0px -8% 0px'});
-    document.querySelectorAll('.plato, .pernil .foto, .otro, .dulce, .momento, .retrato, .paso').forEach(el => {
-      const r = el.getBoundingClientRect();
-      if(r.top > innerHeight){ el.classList.add('pre'); io.observe(el); }
-    });
-  }
-})();
-</script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
